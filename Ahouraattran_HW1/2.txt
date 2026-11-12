@@ -1,0 +1,31 @@
+split(self, /, sep=None, maxsplit=-1) unbound builtins.str method
+    Return a list of the substrings in the string, using sep as the separator string.
+
+      sep
+        The separator used to split the string.
+
+        When set to None (the default value), will split on any
+        whitespace character (including \n \r \t \f and spaces) and
+        will discard empty strings from the result.
+      maxsplit
+        Maximum number of splits.                                                                                                                                                        
+        -1 (the default value) means no limit.                                                                                                                                           
+                                                                                                                                                                                         
+    Splitting starts at the front of the string and works to the end.                                                                                                                    
+                                                                                                                                                                                         
+    Note, str.split() is mainly useful for data that has been                                                                                                                            
+    intentionally delimited.  With natural text that includes                                                                                                                            
+    punctuation, consider using the regular expression module.  
+
+تابع اسپلیت با گرفتن یک جدا کننده لیستی از زیر رشته های  رشته اصلی را بر میگرداند که در محل برخورد با جداکننده از یک دیگر جدا شده اند.
+مثال :
+str_name = "this string is just a test for split function"
+str_listed = str_name.split(" ")
+
+این لیست تک تک کلمات موجود در استرینگ را به صورت تک تک شامل می شود
+
+آرگومان دوم این تابع تعداد عملیات جدا سازی را مشخص می کند که به صورت عدد بزرگتر مساوی 1 تعذیف می شود و به صورت دیفالتا برابر -1 که یعنی عدم محدودیت در جداسازی است می باشد.
+str_name = "this string is just a test for split function"
+str_listed = str_name.split(" ", maxsplit = 2)
+
+در این حالت لیست ما شامل 3 عضو می باشد که دو عضو اول تک کلمه و عضو سوم ادامه رشته می باشد.

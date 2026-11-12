@@ -1,0 +1,10 @@
+USE SupportAhoura;
+
+SELECT SUM(AMOUNT) AS SumAmount,
+       COUNT(*) AS NumberOFTRAN,
+       TERMINALNO
+FROM tb_transactions
+WHERE TRANDATE LIKE '140111%'
+-- AND TRANSTATUS = 'S'
+GROUP BY TERMINALNO
+ORDER BY SumAmount DESC;

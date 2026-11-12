@@ -1,0 +1,8 @@
+USE test;
+SELECT SUM(AMOUNT) AS SumAmount,
+       COUNT(*) AS NumberOFTRAN,
+       TERMINALNO
+FROM tb_transactions
+WHERE TRANDATE LIKE '140111%'
+GROUP BY TERMINALNO
+ORDER BY SumAmount DESC;
